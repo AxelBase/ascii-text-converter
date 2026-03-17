@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ascii-text-converter.vercel.app/sitemap.xml
